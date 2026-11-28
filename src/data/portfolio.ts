@@ -3,10 +3,16 @@ import type { Localized } from "../i18n";
 
 import yabaton from "../assets/portfolio/yabaton.jpg";
 import russeluno from "../assets/portfolio/russeluno.webp";
+import russeluno2 from "../assets/portfolio/russeluno-2.jpg";
+import russeluno3 from "../assets/portfolio/russeluno-3.webp";
+import russeluno4 from "../assets/portfolio/russeluno-4.jpg";
+import russeluno5 from "../assets/portfolio/russeluno-5.jpg";
 import kyotoTourism from "../assets/portfolio/kyoto-tourism.jpg";
 import kyotoTourism2 from "../assets/portfolio/kyoto-tourism-2.jpg";
 import kyotoTourism4 from "../assets/portfolio/kyoto-tourism-4.jpg";
 import ladin from "../assets/portfolio/ladin.jpg";
+import ladin2 from "../assets/portfolio/ladin-2.jpg";
+import ladin3 from "../assets/portfolio/ladin-3.jpg";
 import essenceStore from "../assets/portfolio/essence-store.jpg";
 import essenceStore2 from "../assets/portfolio/essence-store-2.jpg";
 import essenceStore3 from "../assets/portfolio/essence-store-3.jpg";
@@ -81,7 +87,7 @@ export const portfolio: Work[] = [
     client: "Russeluno",
     title: { en: "Apparel shoots, 24 sessions", ja: "アパレル撮影（24回）" },
     year: "2023–2024",
-    photos: [russeluno],
+    photos: [russeluno, russeluno2, russeluno3, russeluno4, russeluno5],
     coverPosition: "center 3%",
   },
   {
@@ -134,7 +140,7 @@ export const portfolio: Work[] = [
     client: "LADIN",
     title: { en: "Sports bag commercial", ja: "スポーツバッグ CM" },
     year: "2022",
-    photos: [ladin],
+    photos: [ladin, ladin2, ladin3],
     coverPosition: "center top",
   },
 ];
