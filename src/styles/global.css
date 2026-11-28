@@ -305,11 +305,6 @@ dt {
   padding-top: 0.75rem;
 }
 
-/* The client name is already shown large on text cards */
-.work-placeholder + .work-meta .work-client {
-  display: none;
-}
-
 .work-client {
   font-weight: 500;
 }
