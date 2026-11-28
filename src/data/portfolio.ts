@@ -4,6 +4,8 @@ import type { Localized } from "../i18n";
 import yabaton from "../assets/portfolio/yabaton.jpg";
 import russeluno from "../assets/portfolio/russeluno.webp";
 import kyotoTourism from "../assets/portfolio/kyoto-tourism.jpg";
+import kyotoTourism2 from "../assets/portfolio/kyoto-tourism-2.jpg";
+import kyotoTourism4 from "../assets/portfolio/kyoto-tourism-4.jpg";
 import ladin from "../assets/portfolio/ladin.jpg";
 import essenceStore from "../assets/portfolio/essence-store.jpg";
 import essenceStore2 from "../assets/portfolio/essence-store-2.jpg";
@@ -111,7 +113,7 @@ export const portfolio: Work[] = [
       ja: "京都観光マナー啓発キャンペーン",
     },
     year: "2023",
-    photos: [kyotoTourism],
+    photos: [kyotoTourism, kyotoTourism2, kyotoTourism4],
     coverPosition: "center 32%",
   },
   {
