@@ -18,6 +18,7 @@ import essenceStore2 from "../assets/portfolio/essence-store-2.jpg";
 import essenceStore3 from "../assets/portfolio/essence-store-3.jpg";
 import essenceStore4 from "../assets/portfolio/essence-store-4.jpg";
 import essenceStore5 from "../assets/portfolio/essence-store-5.jpg";
+import aquellos from "../assets/portfolio/aquellos.jpg";
 
 export interface Work {
   /** Client or brand name as written in Latin script */
@@ -57,6 +58,8 @@ export const portfolio: Work[] = [
     title: { en: "New collection shoots", ja: "新コレクション撮影" },
     year: "2025–2026",
     url: "https://www.aquellosojosverdesbishu.com/%E8%A4%87%E8%A3%BD-25aw",
+    photos: [aquellos],
+    coverPosition: "68% 30%",
   },
   {
     client: "Fronville Homes Nagoya",
