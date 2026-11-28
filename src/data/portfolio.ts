@@ -5,6 +5,7 @@ import yabaton from "../assets/portfolio/yabaton.jpg";
 import russeluno from "../assets/portfolio/russeluno.webp";
 import kyotoTourism from "../assets/portfolio/kyoto-tourism.jpg";
 import ladin from "../assets/portfolio/ladin.jpg";
+import essenceStore from "../assets/portfolio/essence-store.jpg";
 
 export interface Work {
   /** Client or brand name as written in Latin script */
@@ -26,6 +27,13 @@ export interface Work {
 
 // Newest first
 export const portfolio: Work[] = [
+  {
+    client: "Essence Store",
+    title: { en: "Winter Styling Look 2026", ja: "Winter Styling Look 2026" },
+    year: "2026",
+    photos: [essenceStore],
+    coverPosition: "center 20%",
+  },
   {
     client: "Aquellos Ojos Verdes",
     title: { en: "New collection shoots", ja: "新コレクション撮影" },
