@@ -6,6 +6,10 @@ import russeluno from "../assets/portfolio/russeluno.webp";
 import kyotoTourism from "../assets/portfolio/kyoto-tourism.jpg";
 import ladin from "../assets/portfolio/ladin.jpg";
 import essenceStore from "../assets/portfolio/essence-store.jpg";
+import essenceStore2 from "../assets/portfolio/essence-store-2.jpg";
+import essenceStore3 from "../assets/portfolio/essence-store-3.jpg";
+import essenceStore4 from "../assets/portfolio/essence-store-4.jpg";
+import essenceStore5 from "../assets/portfolio/essence-store-5.jpg";
 
 export interface Work {
   /** Client or brand name as written in Latin script */
@@ -31,7 +35,13 @@ export const portfolio: Work[] = [
     client: "Essence Store",
     title: { en: "Winter Styling Look 2026", ja: "Winter Styling Look 2026" },
     year: "2026",
-    photos: [essenceStore],
+    photos: [
+      essenceStore,
+      essenceStore2,
+      essenceStore3,
+      essenceStore4,
+      essenceStore5,
+    ],
     coverPosition: "center 20%",
   },
   {
